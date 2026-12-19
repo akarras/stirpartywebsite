@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-8 0 882 268" role="img" aria-labelledby="title">
+<title id="title">Lonely Games</title>
+<defs>
+<linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffff7"/><stop offset=".55" stop-color="#fff5d4"/><stop offset="1" stop-color="#ffdf9a"/></linearGradient>
+<linearGradient id="honey" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe879"/><stop offset=".55" stop-color="#ffc137"/><stop offset="1" stop-color="#ff8e19"/></linearGradient>
+<linearGradient id="coral" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffb543"/><stop offset=".55" stop-color="#ff693d"/><stop offset="1" stop-color="#ea3941"/></linearGradient>
+<linearGradient id="mint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#80ffe0"/><stop offset=".55" stop-color="#29d8c5"/><stop offset="1" stop-color="#00a5b8"/></linearGradient>
+<g id="name" transform="matrix(1,-.045,-.05,1,259,64)">
+  <g id="lonely"><path transform="translate(0 -2)" d="M3 0H36V72H78V100H0Z"/>
+<path transform="translate(84 0)" d="M50 -3C81 -3 97 12 97 49C97 85 81 103 49 103C17 103 1 86 1 51C1 14 19 -3 50 -3ZM50 24C38 24 35 32 35 50C35 68 38 76 49 76C60 76 63 69 63 50C63 32 61 24 50 24Z"/>
+<path transform="translate(187 -2)" d="M2 0H33L66 48V0H96L94 100H64L32 53V100H0Z"/>
+<path transform="translate(290 0)" d="M3 0H82V26H35V38H74V61H35V74H82V100H0Z"/>
+<path transform="translate(379 -2)" d="M3 0H36V72H78V100H0Z"/>
+<path transform="translate(463 0)" d="M0 0H37L53 35L70 0H105L68 66L67 100H34L35 66Z"/></g>
+  <g id="games" transform="translate(84 114) scale(.79 .67)"><path transform="translate(0 -2)" d="M91 6L82 31Q70 24 54 24Q32 24 33 51Q33 79 55 77L65 76V63H49V42H94V94Q76 103 51 103Q0 103 0 51Q0 -3 56 -3Q76 -3 91 6Z"/>
+<path transform="translate(102 0)" d="M0 100L31 0H76L104 100H71L67 82H38L33 100ZM44 60H62L53 24Z"/>
+<path transform="translate(209 -2)" d="M4 0H43L61 48L80 0H118L119 100H87L86 53L69 92H51L33 53L32 100H0Z"/>
+<path transform="translate(333 0)" d="M3 0H82V26H35V38H74V61H35V74H82V100H0Z"/>
+<path transform="translate(421 -2)" d="M82 6L75 30Q57 23 44 23Q34 23 34 28C34 39 85 32 85 69Q85 103 40 103Q18 103 0 95L7 70Q23 77 41 77Q53 77 53 71C53 60 2 67 2 30Q2 -3 46 -3Q68 -3 82 6Z"/></g>
+</g>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round"><g fill-rule="evenodd">
+  <use xlink:href="#name" fill="#102338" stroke="#102338" stroke-width="35" y="8"/>
+<use xlink:href="#name" fill="#102338" stroke="#102338" stroke-width="32" y="0"/>
+<use xlink:href="#name" fill="#dd6126" stroke="#dd6126" stroke-width="2" y="7"/>
+  <g transform="matrix(1,-.045,-.05,1,259,64)">
+    <use xlink:href="#lonely" fill="url(#ivory)"/>
+    <use xlink:href="#games" fill="url(#honey)"/>
+    <path d="M6 160L65 149V162L6 168ZM511 149L571 158L571 166L511 162Z" fill="#ffba32" stroke="#102338" stroke-width="11" paint-order="stroke"/>
+    <path transform="translate(35 133) scale(0.55)" d="M0 -25 Q4 -4 22 0 Q4 4 0 25 Q-4 4 -22 0 Q-4 -4 0 -25Z" fill="#ffcc3e" stroke="#102338" stroke-width="6"/><path transform="translate(541 132) scale(0.55)" d="M0 -25 Q4 -4 22 0 Q4 4 0 25 Q-4 4 -22 0 Q-4 -4 0 -25Z" fill="#ffcc3e" stroke="#102338" stroke-width="6"/>
+  </g>
+</g><g transform="translate(175 121) rotate(-12)">
+    <path d="M-17 24C-17 36 -23 52 -36 61C-54 64 -57 72 -57 83Q-57 95 -46 97Q0 105 46 97Q57 95 57 83C57 72 54 64 36 61C23 52 17 36 17 24A44 44 0 1 0 -17 24Z" transform="translate(0 5)" fill="#102338" stroke="#102338" stroke-width="15"/>
+    <path d="M-17 24C-17 36 -23 52 -36 61C-54 64 -57 72 -57 83Q-57 95 -46 97Q0 105 46 97Q57 95 57 83C57 72 54 64 36 61C23 52 17 36 17 24A44 44 0 1 0 -17 24Z" fill="url(#mint)" stroke="#102338" stroke-width="11"/>
+    <path fill="#09618f" opacity=".75" d="M-51 78Q-2 91 51 78L50 89Q0 99 -50 89ZM-15 31Q-1 36 15 31L18 41Q0 46 -18 41Z"/>
+    <path fill="none" stroke="#fff7d3" stroke-width="6" d="M-31 -31Q-24 -44 -11 -46M-38 70Q-16 74 10 72"/>
+    <circle cx="0" cy="-48" r="3" fill="#fff9da"/>
+    <g transform="translate(-9 0)" fill="#102338">
+      <rect x="-17" y="-20" width="10" height="20" rx="5"/>
+      <rect x="9" y="-20" width="10" height="20" rx="5"/>
+      <path d="M-4 4Q1 10 6 4" fill="none" stroke="#102338" stroke-width="4"/>
+    </g>
+  </g><g transform="translate(78 125) rotate(12)">
+    <path d="M-17 24C-17 36 -23 52 -36 61C-54 64 -57 72 -57 83Q-57 95 -46 97Q0 105 46 97Q57 95 57 83C57 72 54 64 36 61C23 52 17 36 17 24A44 44 0 1 0 -17 24Z" transform="translate(0 5)" fill="#102338" stroke="#102338" stroke-width="15"/>
+    <path d="M-17 24C-17 36 -23 52 -36 61C-54 64 -57 72 -57 83Q-57 95 -46 97Q0 105 46 97Q57 95 57 83C57 72 54 64 36 61C23 52 17 36 17 24A44 44 0 1 0 -17 24Z" fill="url(#coral)" stroke="#102338" stroke-width="11"/>
+    <path fill="#b62137" opacity=".75" d="M-51 78Q-2 91 51 78L50 89Q0 99 -50 89ZM-15 31Q-1 36 15 31L18 41Q0 46 -18 41Z"/>
+    <path fill="none" stroke="#fff7d3" stroke-width="6" d="M-31 -31Q-24 -44 -11 -46M-38 70Q-16 74 10 72"/>
+    <circle cx="0" cy="-48" r="3" fill="#fff9da"/>
+    <g transform="translate(9 0)" fill="#102338">
+      <rect x="-17" y="-20" width="10" height="20" rx="5"/>
+      <rect x="9" y="-20" width="10" height="20" rx="5"/>
+      <path d="M-4 4Q1 10 6 4" fill="none" stroke="#102338" stroke-width="4"/>
+    </g>
+  </g><path transform="translate(122 36) scale(1.04)" d="M0 -25 Q4 -4 22 0 Q4 4 0 25 Q-4 4 -22 0 Q-4 -4 0 -25Z" fill="#ffcc3e" stroke="#102338" stroke-width="6"/></g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1212" height="680" viewBox="0 0 606 340">
+ <defs>
+  <linearGradient id="type" x2="0" y2="1">
+   <stop stop-color="#ffec85"/><stop offset=".39" stop-color="#ffcd38"/><stop offset="1" stop-color="#ff9123"/>
+  </linearGradient>
+  <linearGradient id="cream" x2="0" y2="1">
+   <stop stop-color="#fffef3"/><stop offset="1" stop-color="#ffdf94"/>
+  </linearGradient>
+  <path id="tee" d="M0 0H99V32H68V117H31V32H0Z"/>
+  <path id="arr" fill-rule="evenodd" d="M0 0H65Q99 0 99 38Q99 64 81 72L106 117H65L44 79H37V117H0ZM37 27V53H49Q62 53 62 40Q62 27 49 27Z"/>
+  <path id="spoon" d="M3 117 10 38C-18 23 2-19 24-19S66 23 38 38L45 117Z"/>
+  <g id="title" transform="matrix(1,-.075,-.064,1,98,63)">
+   <g transform="translate(30,0)">
+    <path d="M94 5 85 33Q65 25 48 25Q37 25 37 31Q37 36 58 42Q99 52 99 80Q99 121 46 121Q20 121 -1 112L7 82Q29 92 46 92Q60 92 60 85Q60 80 39 74Q1 64 1 36Q1 -4 50 -4Q79 -4 94 5Z"/>
+    <use xlink:href="#tee" x="101"/>
+    <use xlink:href="#spoon" x="209"/>
+    <use xlink:href="#arr" x="269"/>
+   </g>
+   <g id="party" transform="translate(-39,122)">
+    <path fill-rule="evenodd" d="M0 0H59Q101 0 101 42Q101 84 59 84H37V117H0ZM37 28V56H50Q64 56 64 42T50 28Z"/>
+    <path fill-rule="evenodd" d="M83 117 119 0H168L203 117H165L160 97H124L119 117ZM130 71H154L142 28Z"/>
+    <use xlink:href="#arr" x="206"/>
+    <use xlink:href="#tee" x="306"/>
+    <path d="M401 0H441L459 44 478 0H516L476 75V117H440V75Z"/>
+   </g>
+  </g>
+
+  <radialGradient id="lens" cx=".65" cy=".68" r=".78">
+   <stop stop-color="#fff6bf" stop-opacity=".5"/><stop offset=".32" stop-color="#fff6bf" stop-opacity="0"/>
+   <stop offset=".8" stop-color="#260f31" stop-opacity=".57"/><stop offset="1" stop-color="#ffefdb"/>
+  </radialGradient>
+  <g id="bead">
+   <circle r="33" fill="#fff3c8" stroke="#fff3c8" stroke-width="4"/>
+   <circle r="29" fill="currentColor" stroke="#102534" stroke-width="7"/>
+   <circle r="26" fill="url(#lens)"/>
+   <path d="M-26 0Q-20-29 10-24Q-8-10 26 1Q21 21-6 25Q17 5-26 0" fill="#ffefc6" opacity=".37"/>
+   <path d="M-21-7Q-17-15-10-17M11 18L17 13" stroke-linecap="round" stroke-width="5" fill="none" stroke="#ffffec"/>
+   <circle cx="-3" cy="-19" r="2.6" fill="#fff"/>
+  </g>
+  <path id="flash" d="M0-27Q3-3 21 0Q3 4 0 27Q-4 3-21 0Q-3-3 0-27Z"/>
+  <path id="rim" d="M85 278Q293 334 531 227Q496 319 335 326L251 332Q144 333 85 278Z"/>
+ </defs>
+ <g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M58 203Q-22 75 206 40Q480-12 538 124M8 196L14 199M395 22Q530-3 564 113" fill="none" stroke="#fff2bc" stroke-width="8"/>
+  <path d="M28 169Q-5 64 233 44Q487 8 531 136" fill="none" stroke="#e35328" stroke-width="7"/>
+  <use xlink:href="#rim" fill="#0b3038" stroke="#ffe8a6" stroke-width="11"/>
+  <use xlink:href="#rim" fill="#a5231b" stroke="#102433" stroke-width="9"/>
+  <path d="M126 289Q283 331 464 268Q379 322 224 317Z" fill="#ff9927"/>
+  <use xlink:href="#title" transform="translate(-3 12)" stroke="#fff1ca" stroke-width="41" fill="#122834"/>
+  <use xlink:href="#title" stroke="#fff1ca" stroke-width="35" fill="#142532"/>
+  <use xlink:href="#title" transform="translate(-3 12)" stroke="#122833" stroke-width="30" fill="#112630"/>
+  <use xlink:href="#title" stroke="#122833" stroke-width="25" fill="#112630"/>
+  <use xlink:href="#title" transform="translate(-1 9)" fill="#bc271c" stroke="#c12820" stroke-width="6"/>
+  <use xlink:href="#title" transform="translate(0 4)" fill="#fb6934" stroke="#fc6d36" stroke-width="5"/>
+  <use xlink:href="#title" fill="url(#cream)" stroke="#fff5cc" stroke-width="1.4"/>
+  <g transform="matrix(1,-.075,-.064,1,98,63)">
+   <use xlink:href="#party" fill="url(#type)" stroke="#ffde40" stroke-width="1.6"/>
+   <g stroke="#fff9c6" stroke-width="5" fill="none">
+    <path d="M-33 151V129H17M82 141L87 129H122M174 144V129H203M274 141V129H320M371 128H395"/>
+   </g>
+   <path d="M247 61H277M246 69H278" stroke="#e95325" stroke-width="4"/>
+   <path d="M247 95H278" stroke="#ffb41f" stroke-width="7"/>
+   <use xlink:href="#bead" transform="translate(263 10) scale(.63)" color="#05cdb4"/>
+  </g>
+  <use xlink:href="#bead" transform="translate(69 132) scale(1.03)" color="#ff401b"/>
+  <use xlink:href="#bead" transform="translate(531 92) scale(1.03)" color="#00b0ed"/>
+  <use xlink:href="#flash" transform="translate(86 62) rotate(-15)" stroke="#172638" stroke-width="6" fill="#ffca34"/>
+  <use xlink:href="#flash" transform="translate(576 42) rotate(19)" stroke="#172638" stroke-width="7" fill="#ffca34"/>
+  <use xlink:href="#flash" transform="translate(542 235) scale(.8)" fill="#fff7d0" stroke="#172638" stroke-width="7"/>
+ </g>
+</svg>

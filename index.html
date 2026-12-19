@@ -1,221 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <!-- Basic Page Needs
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-    <meta charset="utf-8" />
-    <title>Stir Party</title>
-    <meta
-      name="description"
-      content="Online Multiplayer Party game launching on Steam in 2020"
-    />
-
-    <!-- Mobile Specific Metas
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <!-- FONT
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-    <link
-      href="//fonts.googleapis.com/css?family=Raleway:400,300,600"
-      rel="stylesheet"
-      type="text/css"
-    />
-
-    <!-- CSS
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-    <link rel="stylesheet" href="css/app.css" />
-
-    <!-- Favicon
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-    <link rel="icon" type="image/png" href="images/favicon.png" />
-  </head>
-  <body>
-    <nav class="navbar d-flex justify-content-end">
-      <div class="">
-        <a href="https://twitter.com/stirparty" class="twitter"></a>
-        <a href="https://reddit.com/r/stirparty" class="reddit"></a>
-        <a href="https://discord.io/stirparty" class="discord"></a>
-        <a href="https://store.steampowered.com/app/658070/Stir_Party/" class="steam"></a>
-      </div>
-    </nav>
-    <header class="section introduction">
-      <div class="video-overlay"></div>
-      <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
-        <source src="videos/2019-03-23 22-45-24_Trim.mp4"/>
-      </video>
-      <div class="container">
-        <div class="row display-3 h-3">
-          <img src="images/StirParty_LogoCropped.png" width="100%" />
-          coming to steam in 2020
-        </div>
-        <br/>
-        <div class="row text-center">
-          <i>this site is still under construction, but you are still welcome to poke around and join the discord</i>
-        </div>
-      </div>
-    </header>
-    <div class="section trailer d-flex flex-column">
-      <div class="container">
-        <div class="row flex-grow">
-          <h2 class="p-5">Trailer</h2>
-          <div class="embed-responsive embed-responsive-16by9">
-            <iframe
-              src="https://www.youtube.com/embed//UOQsOLnaHQk"
-              frameborder="0"
-              allowfullscreen
-            >
-            </iframe>
-          </div>
-        </div>
-        <div class="row">
-          <div class="p-5 col">
-            <h3>Multiplayer</h3>
-            8 players+ in either local or online multiplayer
-          </div>
-          <div class="p-5 col">
-            <h3>Random Fun</h3>
-            over 20 different mini games to try and master
-          </div>
-          <div class="p-5 col">
-            <h3>Customization</h3>
-            unlock hats, choose a color, and build your own party with the people you care about
-          </div>
-        </div>
-      </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stir Party • A multiplayer party game by Lonely Games</title>
+  <meta name="description" content="Knock a friend off the fishing pier. Watch your back in the next round. Stir Party is a PC party game for 2–8 players with 31 minigames and five boards.">
+  <link rel="canonical" href="https://stirparty.com/">
+  <meta name="theme-color" content="#102438">
+  <meta property="og:title" content="Stir Party • New game. Same grudge.">
+  <meta property="og:description" content="One wooden spoon, 31 minigames and a table of friends who can't be trusted. A local and online party game for 2–8 players.">
+  <meta property="og:image" content="https://stirparty.com/media/cover.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Two plush rivals fight over a fish on a wooden pier.">
+  <meta property="og:url" content="https://stirparty.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="media/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="media/pier.webp" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script src="party.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to game</a>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="spark" viewBox="0 0 30 38"><path fill="currentColor" d="M15 0C17 13 19 16 30 19 19 21 17 26 15 38 12 25 10 22 0 19 11 16 13 11 15 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <header>
+    <div class="nav wrap">
+      <a class="brand" href="https://lonely.games/" aria-label="Visit Lonely Games"><img src="media/lonely-games.svg" width="882" height="268" alt="Lonely Games"></a>
+      <nav aria-label="Page sections">
+        <a href="#games">Minigames</a><a href="#table">How to play</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="status" href="#release"><i></i>In development for PC</a>
     </div>
-    <div class="section minigames nicerow">
-      <div class="container">
-        <h2>20+ Minigames</h2>
-        <i>please note:</i> all game-play pictured here was taken from an alpha
-        build<br />
-        <div class="row">
-          <div class="col-md-4">
-            <h4>Asteroids</h4>
-            defend a sun in a distant galaxy from the oncoming asteroid belt
-            <img src="images/alpha_asteroids_gameplay_small.gif" width="100%" />
-          </div>
-          <div class="col-md-4">
-            <h4>Bomb Tag</h4>
-            tag but with way higher stakes!
-          </div>
-          <div class="col-md-4">
-            <h4>Color Fight</h4>
-            color as many cubes as you can
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-4">
-            <h4>Musical Chickens</h4>
-            a twist on the classical musical chairs, but with annoying little
-            chickens that run away just before the end of the round and get you
-            killed. >:c
-          </div>
-          <div class="col-md-4">
-            <h4>Most Valuable Burger</h4>
-          </div>
-          <div class="col-md-4">
-            <h4>Fishing</h4>
-            catch as many fish as possible before the timer runs out
-            <img src="images/alpha_fishing_gameplay_small.gif" width="100%" />
-          </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Stir Party">
+      <div class="plate" aria-hidden="true"></div>
+      <div class="wrap mast">
+        <div class="pitch">
+          <h1><img width="1212" height="680" src="media/stir-party.svg" alt="Stir Party"></h1>
+          <p>New game. Same grudge.</p>
+          <a class="action" id="watch" href="media/gameplay.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5Q5 1 7.5 2.3L22 10.5Q24 12 22 13.5L7.5 21.7Q5 23 5 20.5Z"/></svg>Watch trailer <span>0:37</span></a>
+          <a class="status" href="#release"><i></i>In development for PC</a>
         </div>
       </div>
-    </div>
-    <div class="section socialMedia 100vh">
-      <div class="container">
-        <h3>Community</h3>
-        <div class="row">
-          <div class="col-md-5">
-            <p class="text-align-center">
-              join the <font color="#7289da"><b>Discord</b></font> and engage with the community
-              as the game evolves, more and more the community
-              will be asked for feedback via our polls.
-              keep up with the latest developments on the games with patch notes.<br/>
-              all notifications are optional, and we <font color="red">promise</font> to not spam you.<br>
-              Mr. Shep our bot will take great care of you.
-            </p>
-          </div>
-          <div class="col-md-7">
-            <h4>Discord</h4>
-            <iframe
-              src="https://discordapp.com/widget?id=557049024314605578&theme=dark"
-              width="100%"
-              height="500"
-              allowtransparency="true"
-              frameborder="0"
-            ></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="features min-vh-100">
-      <div class="container p-5">
-        <h2>Potential features</h2>
-        <i>Essentially all of these are at different stages of implementation. Some of them might end up
-          being cut, and not included in the final game. This may happen for any number of reasons.
-          Actions speak louder than words, but one or more of these will <font color="red">probably be cut</font>.
-        </i>
-        <div class="row">
-          <div class="col-md-4">
-            <h3>Steam Workshop</h3>
-          </div>
-          <div class="col-md-4">
-            <h3>Achievements</h3>
-          </div>
-          <div class="col-md-4">
-            <h3>Unlockable Hats</h3>
+      <svg class="kapow" viewBox="0 0 260 224" aria-hidden="true">
+        <g stroke-linecap="round" stroke-width="8" fill="none">
+          <path d="M51 94Q53 52 97 39M145 36Q192 42 204 88M203 131Q190 169 152 180M104 181Q69 177 54 145" stroke="#fff4c6" opacity=".92" stroke-width="4"/>
+          <path d="m41 112-25 3m44 45-18 19m86-150 3-24m71 46 13-19m1 80 33-3m-49 56 22 21m-94 9-1 20" stroke="#ffcd43"/>
+        </g>
+        <use href="#spark" x="36" y="21" width="28" height="38" color="#fff9e9"/>
+        <use href="#spark" x="175" y="177" width="20" height="31" color="#fff9e9"/>
+      </svg>
+    </section>
+    <ul class="features" aria-label="Game features">
+      <li><svg viewBox="0 0 44 38" aria-hidden="true"><circle cx="16" cy="10" r="8"/><circle cx="32" cy="14" r="6"/><path d="M2 34v-4a14 11 0 0 1 28 0v4Zm30-12q11 0 11 12h-9q1-7-2-12"/></svg>2–8 players</li>
+      <li><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M11 6h26q5 0 7 10l3 14q-1 10-9 4l-7-7H17l-7 7q-10 6-9-4l3-14Q6 6 11 6"/><path d="M10 17h10m-5-5v10" stroke="#0a3c49" stroke-width="4" stroke-linecap="round"/><g fill="#0a3c49"><circle cx="32" cy="20" r="2.8"/><circle cx="38" cy="14" r="2.8"/></g></svg>Local + online</li>
+      <li><svg viewBox="0 0 44 40" aria-hidden="true"><g stroke="#0a3c49" stroke-width="2"><circle cx="21" cy="13" r="12"/><circle cx="33" cy="27" r="11"/><circle cx="13" cy="27" r="12"/></g><path d="M7 27q1-6 6-6m14 6q1-5 6-5M15 12q0-5 6-5" stroke="#0a3c49" stroke-width="3" stroke-linecap="round" fill="none"/></svg>31 minigames</li>
+      <li><svg viewBox="0 0 42 42" aria-hidden="true"><g transform="rotate(15 21 21)"><rect x="5" y="5" width="32" height="32" rx="6"/><g fill="#0a3c49"><circle cx="13" cy="13" r="3"/><circle cx="29" cy="13" r="3"/><circle cx="21" cy="21" r="3"/><circle cx="13" cy="29" r="3"/><circle cx="29" cy="29" r="3"/></g></g></svg>5 boards</li>
+    </ul>
+    <section class="bowl" id="games" aria-labelledby="draw">
+      <div class="wrap">
+        <div class="center"><p class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg> Minigames <svg aria-hidden="true"><use href="#spark"/></svg></p>
+        <h2 id="draw">What’s in the bowl?</h2>
+        <p>Each marble holds a minigame. Stir the bowl and see what comes out.</p></div>
+        <div class="showcase">
+          <a class="photo" id="open-shot" href="media/chickens.webp" aria-label="Enlarge Chicken Dodger screenshot">
+            <img id="shot" src="media/chickens.webp" alt="A wall of chickens closes in on the players at the end of a pier." width="1120" height="630" loading="lazy">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </a>
+          <div class="draw-info">
+            <div aria-live="polite" aria-atomic="true">
+              <p class="counter" id="counter">Featured game 1 of 7</p>
+              <h3 id="name">Chicken Dodger</h3>
+              <p id="rule">A wall of chickens is coming down the pier. Jump, find a gap or give your friend a little nudge into the lake.</p>
+            </div>
+            <div class="picker" hidden>
+              <button class="round back" aria-label="Previous minigame"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button class="shuffle"><img src="media/mark.svg" alt="" width="34" height="34">Stir again</button>
+              <button class="round next" aria-label="Next minigame"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
           </div>
         </div>
+        <div id="thumbs" aria-label="Choose a featured minigame" role="group"></div>
       </div>
-    </div>
-    <div class="branding">
-      <div class="container p-5">
-        <h3>Note the developer</h3>
-        <p>
-          If you've made it this far and you like reading words, I'd like talk a little about the game.<br>
-          Stir Party has been a passion project for me for since June 2017.
-          When Steam opened up their marketplace, I knew I wanted to self publish a game. I landed
-          on doing a party game when I realized I wanted to make a multiplayer game, and I couldn't tie
-          myself down to one idea. Having multiple modes freed me to implement whatever kind of gamemode
-          I dreamed up, and it's been a blast. Over the past three years I've grown as a developer, artist, and person.
-          <br>
-          However well Stir Party does, I just wanted to do it, and actually reaching people was an after thought.
-          The fact you're even reading this means everything to me. <br>Thank you.
-          <br>
-          <br>
-          <h5>chew</h5>
-        </p>
-      </div>
-    </div>
-    <div class="section footer">
-      <div class="container">
-        <div class="row">
-          <div class="col">
-            <a href="https://lonely.games"
-              ><img width="100%" src="/images/lonelygames_logo.png"
-            /></a>
-          </div>
-          <div class="col">
-            <h4 style="text-align: center">built with ♥</h4>
-          </div>
-          <div class="col">
-            <h4>contact:</h4>
-            support:
-            <a href="mailto:support@stirparty.net">support@stirparty.net</a
-            ><br />
-            business inquiry:
-            <a href="mailto:chew@lonely.games">chew@lonely.games</a>
-          </div>
+    </section>
+    <section class="play" id="table" aria-labelledby="ways">
+      <div class="wrap">
+        <p class="eyebrow">How to play</p>
+        <h2 id="ways">One round or all night?</h2>
+        <div class="modes">
+          <article><img src="media/marbles.webp" loading="lazy" width="1120" height="630" alt="The Color Fight arena floats inside a glass marble above the wooden bowl."><h3>Quick Play</h3><p>Your friend knocks you off the fishing pier. The next marble drops you both onto a narrow bridge in Color Fight. Time to get even.</p></article>
+          <article><img src="media/parade.webp" loading="lazy" width="1120" height="630" alt="Eight players take different paths across the Prize Parade board."><h3>Board Game</h3><p>Everyone rolls together. Race for ribbons on Prize Parade, catch a lift on a spinning tea tray in Lazy Susan or sneak past the sleeping cat in Cat Village.</p></article>
+          <article><img src="media/table.webp" loading="lazy" width="1120" height="630" alt="Eight plush players pose for a group photo after the round."><h3>Make it yours</h3><p>Pick a plush, stitch on a pattern and find a hat for the group photo. Then build a board your friends will never forgive you for.</p></article>
         </div>
-        ©2019 Valve Corporation. Steam and the Steam logo are trademarks and/or
-        registered trademarks of Valve Corporation in the U.S. and/or other
-        countries.<br />
-        ©2019 Lonely Games
       </div>
+    </section>
+    <section class="faq wrap" id="faq" aria-labelledby="faq-heading">
+      <div><p class="eyebrow">FAQ</p><h2 id="faq-heading">Before you<br> pull up a chair</h2></div>
+      <div>
+        <details id="release" open><summary>When can I play?</summary><p>Stir Party is in private testing on Steam for PC. I’ll post public playtest details here when there’s a date.</p></details>
+        <details><summary>Can we play on the same computer?</summary><p>Yes. Two people can share a keyboard, and you can add controllers. Online, two people can join from the same guest PC. There’s room for eight players in all.</p></details>
+        <details><summary>What if I’m the first one here?</summary><p>Play a full match against bots. When your friends arrive, they can take open bot seats. Or see who can knock over all six dominoes with the beach ball while you wait.</p></details>
+        <details><summary>Can I make my own minigame?</summary><p>The current build includes a board editor and a plush designer. The Creator Kit lets you write minigames in Rust. Steam Workshop sharing is in private testing.</p></details>
+        <details><summary>What happened to the 2020 release?</summary><p>I started Stir Party in college in 2017. I missed that release date. Years later I came back to the same idea and rebuilt it around a bowl of marbles and a bunch of competitive stuffed animals.</p></details>
+        <details><summary>How is Stir Party made?</summary><p>I’m a solo developer using Rust and Bevy. I use ChatGPT and Claude to help write code, including routines that build props and make music. The score changes as you play. This site uses game footage and AI-assisted vector graphics.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="https://lonely.games/" class="brand" aria-label="Visit Lonely Games"><img src="media/lonely-games.svg" width="882" height="268" alt="Lonely Games"></a><span>One developer. Bring friends.</span><a href="#top">Back to top ↑</a></div></footer>
+  <dialog id="gallery" aria-labelledby="slide-title">
+    <form method="dialog">
+      <strong id="slide-title" aria-live="polite"></strong>
+      <button aria-label="Close screenshot" autofocus>Close ×</button>
+    </form>
+    <img id="enlarged" alt="" width="1120" height="630">
+    <div class="paging">
+      <button type="button" class="previous" aria-label="Previous screenshot">← Previous</button>
+      <span id="position"></span>
+      <button type="button" class="forward" aria-label="Next screenshot">Next →</button>
     </div>
-    <script type="text/javascript" src="//downloads.mailchimp.com/js/signup-forms/popup/unique-methods/embed.js" data-dojo-config="usePlainJson: true, isDebug: false"></script><script type="text/javascript">window.dojoRequire(["mojo/signup-forms/Loader"], function(L) { L.start({"baseUrl":"mc.us4.list-manage.com","uuid":"233d1116165e1d535ef983d90","lid":"76e0bed1b5","uniqueMethods":true}) })</script>
-    <!-- End Document
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  </body>
+  </dialog>
+  <dialog id="cinema" aria-label="Stir Party gameplay trailer">
+    <form method="dialog"><strong>Stir Party · Early gameplay</strong><button aria-label="Close trailer" autofocus>Close ×</button></form>
+    <video controls playsinline preload="none" poster="media/cover.jpg" width="1600" height="900" aria-label="Gameplay montage with music and game effects, no speech"><source src="media/gameplay.mp4" type="video/mp4"></video>
+    <details><summary>Trailer description</summary><p>A marble drops two rivals onto a fishing pier. One knocks the other into the water. They meet again on a bridge made of colored keys, then face off across boards, a stadium and a wall of chickens. A fast instrumental score and game sounds accompany the action. No dialogue.</p></details>
+  </dialog>
+</body>
 </html>

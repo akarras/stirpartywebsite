@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 128 128">
+ <defs>
+  <linearGradient id="maple" x2=".023" y2="1">
+   <stop stop-color="#e3a760"/><stop offset=".16" stop-color="#bf773b"/>
+   <stop offset=".43" stop-color="#a65627"/><stop offset=".5" stop-color="#ae602d"/>
+   <stop offset=".68" stop-color="#934019"/><stop offset="1" stop-color="#612917"/>
+  </linearGradient>
+  <path id="star" d="M0-14Q2-2 12 0Q2 2 0 14Q-2 2-12 0Q-2-2 0-14Z"/>
+  <g id="marble">
+   <circle cx="48" cy="50" r="44" fill="#181b21" opacity=".78"/>
+   <circle cx="48" cy="46" r="43" fill="currentColor" stroke="#261f27" stroke-width="3"/>
+   <circle cx="48" cy="46" r="40.5" fill="url(#orb)" stroke="#ffedcb" stroke-opacity=".78" stroke-width="1.9"/>
+   <path d="M11 48Q16 6 63 10C32 16 38 47 85 45Q79 79 43 85C70 66 64 48 11 48" fill="#fff9db" opacity=".3"/>
+   <path d="M15 39Q23 25 34 22M63 71Q76 64 77 54" stroke="#fff9de" stroke-width="5" stroke-linecap="round" fill="none"/>
+   <circle cx="42" cy="17" r="4" fill="#fff"/>
+  </g>
+  <radialGradient id="orb" cx=".64" cy=".68" r=".74">
+   <stop stop-color="#ffffff" stop-opacity=".39"/><stop offset=".38" stop-color="#ffffff" stop-opacity="0"/>
+   <stop offset=".74" stop-color="#240b28" stop-opacity=".42"/><stop offset=".92" stop-color="#370c2d" stop-opacity=".66"/><stop offset="1" stop-color="#fffacb" stop-opacity=".82"/>
+  </radialGradient>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round" stroke="#152632" stroke-width="5" transform="translate(0 6)">
+  <path fill="#152632" stroke="#fff4d2" stroke-width="4" d="M6 64Q1 50 11 42L15 32 8 23 17 17 26 1 36 16 42 17Q57 1 80 17L88 21 98 3C110-10 127 4 118 22L109 38Q128 43 120 67C114 106 91 114 73 114H49Q12 111 6 64Z"/>
+   <path d="M11 59Q60 32 117 59Q116 101 80 108H45Q16 103 11 59Z" fill="url(#maple)"/>
+   <ellipse cx="64" cy="56" rx="53" ry="17" fill="#622b20"/>
+   <path d="M67 65L98 10C105-1 119 6 114 18L81 68Z" fill="#ffbe69"/>
+   <path d="M89 39L106 10" stroke="#e63d25" stroke-width="9"/>
+   <path d="M88 35L96 39" stroke="#fff097" stroke-width="3"/>
+   <use xlink:href="#marble" transform="translate(14 29) scale(.38)" color="#db1e34" stroke="none"/>
+   <use xlink:href="#marble" transform="translate(37 11) scale(.46)" color="#199cec" stroke="none"/>
+   <use xlink:href="#marble" transform="translate(70 29) scale(.43)" color="#ffc631" stroke="none"/>
+   <use xlink:href="#marble" transform="translate(40 34) scale(.48)" color="#01bf98" stroke="none"/>
+   <path d="M11 59Q61 83 117 59L115 73Q60 96 14 73Z" fill="#ffbd60"/>
+   <path d="M28 86Q61 101 99 86" fill="none" stroke="#ffcd71" stroke-width="4"/>
+   <use xlink:href="#star" x="26" y="19" fill="#ffe998" stroke-width="3.5"/>
+ </g>
+</svg>
